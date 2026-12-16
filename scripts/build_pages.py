@@ -27,7 +27,7 @@ from pathlib import Path
 SITE = "https://duruunalan.com"
 BASE = SITE + "/circa/"
 URL = {"en": BASE, "tr": BASE + "tr/"}
-REPO = "https://github.com/mfduru/circa"
+REPO = "https://github.com/durunalan/circa"
 XLSX = "museum_circa_dates.xlsx"
 PUBLISHED = "2026-12-05"
 MODIFIED = {"en": "2026-12-12", "tr": "2026-12-11"}  # rewritten text: Turkish 11 December, English 12 December 2026

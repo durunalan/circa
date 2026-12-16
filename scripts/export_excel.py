@@ -30,7 +30,7 @@ import os
 import xlsxwriter
 
 ESSAY = {"en": "https://duruunalan.com/circa/", "tr": "https://duruunalan.com/circa/tr/"}
-REPO = "https://github.com/mfduru/circa"
+REPO = "https://github.com/durunalan/circa"
 SOURCES = [
     ("The Metropolitan Museum of Art, Open Access CSV (MetObjects.csv)",
      "Version of 30 November 2026, commit edaffe3. CC0.", "https://github.com/metmuseum/openaccess"),
